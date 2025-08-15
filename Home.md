@@ -31,5 +31,7 @@
 
 
 ### Метрики
-https://github.com/sntnicolas/TestStrategy/wiki/QA-metrics
-
+[Метрики QA](https://github.com/sntnicolas/TestStrategy/wiki/QA-metrics
+)
+### Процессы обеспечения качества
+[Root Cause Analysis](https://github.com/sntnicolas/TestStrategy/wiki/Root-Cause-Analysis  )  
